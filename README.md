@@ -6,6 +6,8 @@
 ![螢幕擷取畫面 2025-07-05 161211](https://github.com/user-attachments/assets/5813bd57-ad1f-4e97-a929-a25a9ec27cba)
 
 
+**🔗 線上試用：** https://pondahai.github.io/subleq_simulator/
+
 ## 專案亮點
 
 *   **單一檔案，零依賴**：所有功能（HTML, CSS, JavaScript）都包含在一個檔案中，無需安裝任何伺服器或函式庫，直接用瀏覽器開啟即可使用。
