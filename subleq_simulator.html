@@ -264,7 +264,11 @@ document.addEventListener('DOMContentLoaded', () => {
             if (!this.isRunning) {
                 const pcEl = memoryViewEl.querySelector('.pc-highlight');
                 if (pcEl) {
-                    pcEl.scrollIntoView({ block: 'center', behavior: 'smooth' });
+                    // 只捲動記憶體區本身，不帶動整個網頁
+                    const boxRect = memoryViewEl.getBoundingClientRect();
+                    const elRect = pcEl.getBoundingClientRect();
+                    const target = memoryViewEl.scrollTop + (elRect.top - boxRect.top) - (memoryViewEl.clientHeight - elRect.height) / 2;
+                    memoryViewEl.scrollTo({ top: target, behavior: 'smooth' });
                 }
             }
         }
